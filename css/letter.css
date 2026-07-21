@@ -1,0 +1,79 @@
+.cheer {
+  font-size: 60px;
+  animation: bounceIn .7s cubic-bezier(.2, .8, .3, 1.4);
+}
+
+.cheer-word {
+  margin-top: 4px;
+  font-family: var(--font-script);
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 1;
+  color: var(--color-accent);
+}
+
+.cheer-title {
+  margin: 8px 0 6px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(24px, 5vw, 34px);
+  line-height: 1.2;
+  color: var(--color-heading);
+  text-wrap: pretty;
+}
+
+.cheer-note {
+  max-width: 400px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-muted);
+  text-wrap: pretty;
+}
+
+.letter {
+  margin-top: 26px;
+  padding: clamp(20px, 4vw, 30px);
+  text-align: left;
+  background: var(--surface-letter);
+  border: 1.5px dashed var(--border-letter);
+  border-radius: var(--radius-letter);
+}
+
+.letter__heading {
+  margin-bottom: 14px;
+  font-family: var(--font-script);
+  font-weight: 700;
+  font-size: 27px;
+  text-align: center;
+  color: var(--color-accent);
+}
+
+.letter__lead {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.letter__p {
+  margin: 0 0 14px;
+  font-size: 16.5px;
+  line-height: 1.9;
+  color: var(--color-letter);
+  text-wrap: pretty;
+}
+
+.letter__p--tight {
+  margin-bottom: 6px;
+}
+
+.letter__sign {
+  margin-top: 14px;
+  font-family: var(--font-script);
+  font-weight: 700;
+  font-size: 30px;
+  text-align: right;
+  color: var(--color-accent);
+}

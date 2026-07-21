@@ -1,0 +1,58 @@
+@keyframes floaty {
+  0%,
+  100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-14px) rotate(6deg); }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(.92) translateY(14px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(.5); }
+  60% { opacity: 1; transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+@keyframes petalFall {
+  0% { opacity: 0; transform: translate3d(0, -12vh, 0) rotate(0); }
+  8% { opacity: 1; }
+  100% { opacity: .9; transform: translate3d(var(--sway, 0px), 112vh, 0) rotate(560deg); }
+}
+
+@keyframes confFall {
+  0% { opacity: 0; transform: translateY(-12vh) rotate(0); }
+  10% { opacity: 1; }
+  100% { opacity: 1; transform: translateY(112vh) rotate(720deg); }
+}
+
+@keyframes heartUp {
+  0% { opacity: 0; transform: translateY(0) scale(.7); }
+  14% { opacity: .9; }
+  86% { opacity: .9; }
+  100% { opacity: 0; transform: translateY(-96vh) scale(1.05); }
+}
+
+@keyframes hooPop {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.4) rotate(-10deg); }
+  60% { transform: translate(-50%, -50%) scale(1.12) rotate(4deg); }
+  100% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(-2deg); }
+}
+
+@keyframes wobbly {
+  0%,
+  100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-item,
+  .mascot {
+    animation: none;
+  }
+
+  .overlay--celebration {
+    display: none;
+  }
+}
