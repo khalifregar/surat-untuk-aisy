@@ -1,0 +1,74 @@
+.ambient-item {
+  position: absolute;
+  animation-name: floaty;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.petal,
+.confetti,
+.heart {
+  position: absolute;
+}
+
+.petal {
+  top: 0;
+  animation-name: petalFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.confetti {
+  top: 0;
+  border-radius: 2px;
+  animation-name: confFall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.heart {
+  top: 86vh;
+  animation-name: heartUp;
+  animation-timing-function: ease-in;
+  animation-iteration-count: infinite;
+}
+
+.music-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: var(--layer-music);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  font-size: 20px;
+  cursor: pointer;
+  background: var(--surface);
+  border: 1.5px solid var(--border-music);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-music);
+}
+
+.tease-bubble {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: var(--layer-bubble);
+  max-width: min(82vw, 320px);
+  padding: 8px 18px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--bubble-text);
+  background: var(--surface);
+  border: 2px solid var(--border-bubble);
+  border-radius: var(--radius-bubble);
+  box-shadow: var(--shadow-bubble);
+  transform: translate(-50%, -50%);
+  animation: hooPop .45s var(--ease-bounce);
+}
